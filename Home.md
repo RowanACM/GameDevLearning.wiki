@@ -1,6 +1,6 @@
 Welcome to the GameDev learning wiki!
 
-The goal of this wiki is to get people started with Unity tutorials and concepts important to game development in general.
+Check out the sidebar for pages with learning resources for the following software:
 
 ## Recommended Free Software for Game Development
 * Blender - Open Source 3d Modeling, Texturing, and Animation Suite
